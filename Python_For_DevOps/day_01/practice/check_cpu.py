@@ -12,3 +12,4 @@ def check_cpu_threshold():
         print("CPU in Safe state...")
     
 check_cpu_threshold()
+
